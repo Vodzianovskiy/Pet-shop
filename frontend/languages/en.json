@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "about": "About Us"
+  },
+  "hero": {
+    "title": "Pet Paradise Shop",
+    "subtitle": "Everything Your Pet Needs",
+    "description": "Quality products for your beloved pets",
+    "cta": "Shop Now"
+  },
+  "categories": {
+    "title": "Shop by Category",
+    "all": "All Products",
+    "dogs": "For Dogs",
+    "cats": "For Cats",
+    "birds": "For Birds",
+    "small_pets": "Small Pets"
+  },
+  "product": {
+    "add_to_cart": "Add to Cart",
+    "price": "Price",
+    "in_stock": "In Stock",
+    "out_of_stock": "Out of Stock",
+    "description": "Description",
+    "featured": "Featured Products"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "continue_shopping": "Continue Shopping",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shipping_info": "Calculated at checkout",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "quantity": "Quantity",
+    "remove": "Remove",
+    "item_added": "Item added to cart!"
+  },
+  "order": {
+    "title": "Order Details",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "address": "Delivery Address",
+    "order_summary": "Order Summary",
+    "submit": "Place Order",
+    "success": "Order sent successfully!",
+    "error": "Error sending order. Please try again.",
+    "required": "This field is required",
+    "invalid_email": "Please enter a valid email"
+  },
+  "thank_you": {
+    "title": "Thank You!",
+    "message": "Your order has been received successfully",
+    "info": "We will contact you shortly to confirm your order",
+    "back_home": "Back to Home",
+    "view_catalog": "Continue Shopping"
+  },
+  "footer": {
+    "contact": "Contact Us",
+    "email": "Email",
+    "phone": "Phone",
+    "social": "Follow Us",
+    "copyright": "© 2026 Pet Paradise. All rights reserved."
+  }
+}

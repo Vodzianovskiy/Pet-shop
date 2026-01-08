@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalogus",
+    "cart": "Winkelwagen",
+    "about": "Over ons"
+  },
+  "hero": {
+    "title": "Pet Paradise Winkel",
+    "subtitle": "Alles wat uw huisdier nodig heeft",
+    "description": "Kwaliteitsproducten voor uw geliefde huisdieren",
+    "cta": "Nu winkelen"
+  },
+  "categories": {
+    "title": "Winkelen op categorie",
+    "all": "Alle producten",
+    "dogs": "Voor honden",
+    "cats": "Voor katten",
+    "birds": "Voor vogels",
+    "small_pets": "Kleine huisdieren"
+  },
+  "product": {
+    "add_to_cart": "Toevoegen aan winkelwagen",
+    "price": "Prijs",
+    "in_stock": "Op voorraad",
+    "out_of_stock": "Niet op voorraad",
+    "description": "Beschrijving",
+    "featured": "Aanbevolen producten"
+  },
+  "cart": {
+    "title": "Uw winkelwagen",
+    "empty": "Uw winkelwagen is leeg",
+    "continue_shopping": "Doorgaan met winkelen",
+    "subtotal": "Subtotaal",
+    "shipping": "Verzending",
+    "shipping_info": "Berekend bij afrekenen",
+    "total": "Totaal",
+    "checkout": "Doorgaan naar afrekenen",
+    "quantity": "Hoeveelheid",
+    "remove": "Verwijderen",
+    "item_added": "Item toegevoegd aan winkelwagen!"
+  },
+  "order": {
+    "title": "Bestelgegevens",
+    "name": "Volledige naam",
+    "email": "E-mailadres",
+    "phone": "Telefoonnummer",
+    "address": "Bezorgadres",
+    "order_summary": "Besteloverzicht",
+    "submit": "Bestelling plaatsen",
+    "success": "Bestelling succesvol verzonden!",
+    "error": "Fout bij verzenden van bestelling. Probeer het opnieuw.",
+    "required": "Dit veld is verplicht",
+    "invalid_email": "Voer een geldig e-mailadres in"
+  },
+  "thank_you": {
+    "title": "Bedankt!",
+    "message": "Uw bestelling is succesvol ontvangen",
+    "info": "We nemen binnenkort contact met u op om uw bestelling te bevestigen",
+    "back_home": "Terug naar home",
+    "view_catalog": "Doorgaan met winkelen"
+  },
+  "footer": {
+    "contact": "Neem contact op",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "social": "Volg ons",
+    "copyright": "© 2026 Pet Paradise. Alle rechten voorbehouden."
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "category": "dogs",
+      "price": 450,
+      "stock": 15,
+      "image": "img/1.jpg",
+      "name": {
+        "en": "Premium Dog Food 5kg",
+        "uk": "Преміум корм для собак 5кг",
+        "ru": "Премиум корм для собак 5кг",
+        "nl": "Premium Hondenvoer 5kg"
+      },
+      "description": {
+        "en": "High-quality nutrition for adult dogs with chicken and rice",
+        "uk": "Високоякісне харчування для дорослих собак з куркою та рисом",
+        "ru": "Высококачественное питание для взрослых собак с курицей и рисом",
+        "nl": "Hoogwaardige voeding voor volwassen honden met kip en rijst"
+      },
+      "alt": {
+        "en": "Premium dog food bag with kibble",
+        "uk": "Пакет преміум корму для собак з гранулами",
+        "ru": "Пакет премиум корма для собак с гранулами",
+        "nl": "Premium hondenvoer zak met brokjes"
+      }
+    },
+    {
+      "id": 2,
+      "category": "dogs",
+      "price": 120,
+      "stock": 25,
+      "image": "img/2.jpg",
+      "name": {
+        "en": "Dog Leash and Collar Set",
+        "uk": "Набір повідок та нашийник для собак",
+        "ru": "Набор поводок и ошейник для собак",
+        "nl": "Hondenriem en halsband set"
+      },
+      "description": {
+        "en": "Durable leather leash and adjustable collar for medium to large dogs",
+        "uk": "Міцний шкіряний повідок та регульований нашийник для середніх та великих собак",
+        "ru": "Прочный кожаный поводок и регулируемый ошейник для средних и больших собак",
+        "nl": "Duurzame leren riem en verstelbare halsband voor middelgrote tot grote honden"
+      },
+      "alt": {
+        "en": "Leather dog leash and collar on wooden surface",
+        "uk": "Шкіряний повідок та нашийник для собак на дерев'яній поверхні",
+        "ru": "Кожаный поводок и ошейник для собак на деревянной поверхности",
+        "nl": "Leren hondenriem en halsband op houten oppervlak"
+      }
+    },
+    {
+      "id": 3,
+      "category": "dogs",
+      "price": 85,
+      "stock": 30,
+      "image": "img/3.jpg",
+      "name": {
+        "en": "Interactive Dog Toy",
+        "uk": "Інтерактивна іграшка для собак",
+        "ru": "Интерактивная игрушка для собак",
+        "nl": "Interactief hondenspeelgoed"
+      },
+      "description": {
+        "en": "Puzzle toy that keeps your dog mentally stimulated and entertained",
+        "uk": "Головоломка, яка тримає вашу собаку в розумовому тонусі та розважає",
+        "ru": "Головоломка, которая держит вашу собаку в умственном тонусе и развлекает",
+        "nl": "Puzzelspeelgoed dat uw hond mentaal stimuleert en vermaakt"
+      },
+      "alt": {
+        "en": "Colorful interactive dog puzzle toy",
+        "uk": "Кольорова інтерактивна іграшка-головоломка для собак",
+        "ru": "Красочная интерактивная игрушка-головоломка для собак",
+        "nl": "Kleurrijk interactief hondenpuzzelspeelgoed"
+      }
+    },
+    {
+      "id": 4,
+      "category": "dogs",
+      "price": 95,
+      "stock": 20,
+      "image": "img/4.jpg",
+      "name": {
+        "en": "Comfortable Dog Bed",
+        "uk": "Зручне ліжко для собак",
+        "ru": "Удобная кровать для собак",
+        "nl": "Comfortabele hondenmand"
+      },
+      "description": {
+        "en": "Soft and cozy bed with orthopedic support for your dog's comfort",
+        "uk": "М'яке та затишне ліжко з ортопедичною підтримкою для комфорту вашої собаки",
+        "ru": "Мягкая и уютная кровать с ортопедической поддержкой для комфорта вашей собаки",
+        "nl": "Zacht en gezellig bed met orthopedische ondersteuning voor het comfort van uw hond"
+      },
+      "alt": {
+        "en": "Comfortable gray dog bed with soft padding",
+        "uk": "Зручне сіре ліжко для собак з м'якою підстилкою",
+        "ru": "Удобная серая кровать для собак с мягкой подстилкой",
+        "nl": "Comfortabele grijze hondenmand met zachte vulling"
+      }
+    },
+    {
+      "id": 5,
+      "category": "cats",
+      "price": 380,
+      "stock": 20,
+      "image": "img/5.jpg",
+      "name": {
+        "en": "Premium Cat Food 4kg",
+        "uk": "Преміум корм для котів 4кг",
+        "ru": "Премиум корм для кошек 4кг",
+        "nl": "Premium Kattenvoer 4kg"
+      },
+      "description": {
+        "en": "Nutritious dry food with salmon and vegetables for adult cats",
+        "uk": "Поживний сухий корм з лососем та овочами для дорослих котів",
+        "ru": "Питательный сухой корм с лососем и овощами для взрослых кошек",
+        "nl": "Voedzame droge voeding met zalm en groenten voor volwassen katten"
+      },
+      "alt": {
+        "en": "Premium cat food in a bowl with kibble",
+        "uk": "Преміум корм для котів у мисці з гранулами",
+        "ru": "Премиум корм для кошек в миске с гранулами",
+        "nl": "Premium kattenvoer in een kom met brokjes"
+      }
+    },
+    {
+      "id": 6,
+      "category": "cats",
+      "price": 35,
+      "stock": 40,
+      "image": "img/6.jpg",
+      "name": {
+        "en": "Cat Toy Mouse",
+        "uk": "Іграшка-мишка для котів",
+        "ru": "Игрушка-мышка для кошек",
+        "nl": "Kattenspeelgoed muis"
+      },
+      "description": {
+        "en": "Realistic mouse toy with catnip to keep your cat active and playful",
+        "uk": "Реалістична іграшка-мишка з котячою м'ятою для активності та ігор вашої кішки",
+        "ru": "Реалистичная игрушка-мышка с кошачьей мятой для активности и игр вашей кошки",
+        "nl": "Realistisch muisspeelgoed met kattenkruid om uw kat actief en speels te houden"
+      },
+      "alt": {
+        "en": "Gray cat toy mouse on white background",
+        "uk": "Сіра іграшка-мишка для котів на білому фоні",
+        "ru": "Серая игрушка-мышка для кошек на белом фоне",
+        "nl": "Grijze kattenspeelgoed muis op witte achtergrond"
+      }
+    },
+    {
+      "id": 7,
+      "category": "cats",
+      "price": 45,
+      "stock": 40,
+      "image": "img/7.jpg",
+      "name": {
+        "en": "Cat Scratching Post",
+        "uk": "Котяча когтеточка",
+        "ru": "Кошачья когтеточка",
+        "nl": "Krabpaal voor katten"
+      },
+      "description": {
+        "en": "Tall scratching post with multiple levels and hanging toys",
+        "uk": "Висока когтеточка з кількома рівнями та іграшками",
+        "ru": "Высокая когтеточка с несколькими уровнями и игрушками",
+        "nl": "Hoge krabpaal met meerdere niveaus en hangende speeltjes"
+      },
+      "alt": {
+        "en": "Tall multi-level cat scratching post with toys",
+        "uk": "Висока багаторівнева когтеточка для котів з іграшками",
+        "ru": "Высокая многоуровневая когтеточка для кошек с игрушками",
+        "nl": "Hoge meerniveau krabpaal voor katten met speeltjes"
+      }
+    },
+    {
+      "id": 8,
+      "category": "cats",
+      "price": 55,
+      "stock": 25,
+      "image": "img/8.jpg",
+      "name": {
+        "en": "Cozy Cat Bed House",
+        "uk": "Затишний будиночок-ліжко для котів",
+        "ru": "Уютный домик-кровать для кошек",
+        "nl": "Gezellige kattenmand huis"
+      },
+      "description": {
+        "en": "Soft and warm cat bed house with plush interior for ultimate comfort",
+        "uk": "М'який та теплий будиночок-ліжко для котів з м'якою внутрішньою частиною для максимального комфорту",
+        "ru": "Мягкий и теплый домик-кровать для кошек с плюшевым интерьером для максимального комфорта",
+        "nl": "Zacht en warm kattenmand huis met pluche interieur voor ultiem comfort"
+      },
+      "alt": {
+        "en": "Gray cozy cat bed house with soft interior",
+        "uk": "Сірий затишний будиночок-ліжко для котів з м'якою внутрішньою частиною",
+        "ru": "Серый уютный домик-кровать для кошек с мягким интерьером",
+        "nl": "Grijs gezellig kattenmand huis met zacht interieur"
+      }
+    },
+    {
+      "id": 9,
+      "category": "birds",
+      "price": 65,
+      "stock": 22,
+      "image": "img/9.jpg",
+      "name": {
+        "en": "Bird Cage with Accessories",
+        "uk": "Клітка для птахів з аксесуарами",
+        "ru": "Клетка для птиц с аксессуарами",
+        "nl": "Vogelkooi met accessoires"
+      },
+      "description": {
+        "en": "Spacious cage with perches, food dishes, and toys included",
+        "uk": "Простора клітка з жердочками, годівницями та іграшками",
+        "ru": "Просторная клетка с жердочками, кормушками и игрушками",
+        "nl": "Ruime kooi met zitstokken, voerbakken en speeltjes inbegrepen"
+      },
+      "alt": {
+        "en": "White bird cage with perches and accessories",
+        "uk": "Біла клітка для птахів з жердочками та аксесуарами",
+        "ru": "Белая клетка для птиц с жердочками и аксессуарами",
+        "nl": "Witte vogelkooi met zitstokken en accessoires"
+      }
+    },
+    {
+      "id": 10,
+      "category": "birds",
+      "price": 150,
+      "stock": 18,
+      "image": "img/10.jpg",
+      "name": {
+        "en": "Premium Bird Seed Mix 2kg",
+        "uk": "Преміум суміш насіння для птахів 2кг",
+        "ru": "Премиум смесь семян для птиц 2кг",
+        "nl": "Premium Vogelmix 2kg"
+      },
+      "description": {
+        "en": "Nutritious seed blend for parrots, canaries, and finches",
+        "uk": "Поживна суміш насіння для папуг, канарійок та зябликів",
+        "ru": "Питательная смесь семян для попугаев, канареек и зябликов",
+        "nl": "Voedzame zaadmix voor papegaaien, kanaries en vinken"
+      },
+      "alt": {
+        "en": "Colorful bird seed mix in a bowl",
+        "uk": "Кольорова суміш насіння для птахів у мисці",
+        "ru": "Красочная смесь семян для птиц в миске",
+        "nl": "Kleurrijke vogelzaadmix in een kom"
+      }
+    },
+    {
+      "id": 11,
+      "category": "small_pets",
+      "price": 55,
+      "stock": 28,
+      "image": "img/11.jpg",
+      "name": {
+        "en": "Hamster Exercise Wheel",
+        "uk": "Бігове колесо для хом'яка",
+        "ru": "Беговое колесо для хомяка",
+        "nl": "Hamster loopwiel"
+      },
+      "description": {
+        "en": "Quiet running wheel with solid surface for safe hamster exercise",
+        "uk": "Тихе бігове колесо з суцільною поверхнею для безпечних вправ хом'яка",
+        "ru": "Тихое беговое колесо с цельной поверхностью для безопасных упражнений хомяка",
+        "nl": "Stil loopwiel met solide oppervlak voor veilige hamsteroefeningen"
+      },
+      "alt": {
+        "en": "Red hamster exercise wheel on white background",
+        "uk": "Червоне бігове колесо для хом'яка на білому фоні",
+        "ru": "Красное беговое колесо для хомяка на белом фоне",
+        "nl": "Rood hamster loopwiel op witte achtergrond"
+      }
+    },
+    {
+      "id": 12,
+      "category": "small_pets",
+      "price": 30,
+      "stock": 42,
+      "image": "img/12.jpg",
+      "name": {
+        "en": "Rabbit Food and Hay 1.5kg",
+        "uk": "Корм та сіно для кролів 1.5кг",
+        "ru": "Корм и сено для кроликов 1.5кг",
+        "nl": "Konijnenvoer en hooi 1.5kg"
+      },
+      "description": {
+        "en": "High-fiber pellets and premium hay with essential nutrients for healthy rabbits",
+        "uk": "Високоволокнисті гранули та преміум сіно з необхідними поживними речовинами для здорових кролів",
+        "ru": "Высоковолокнистые гранулы и премиум сено с необходимыми питательными веществами для здоровых кроликов",
+        "nl": "Vezelrijke pellets en premium hooi met essentiële voedingsstoffen voor gezonde konijnen"
+      },
+      "alt": {
+        "en": "Rabbit food pellets and hay in a bowl",
+        "uk": "Гранули корму та сіно для кролів у мисці",
+        "ru": "Гранулы корма и сено для кроликов в миске",
+        "nl": "Konijnenvoer pellets en hooi in een kom"
+      }
+    }
+  ]
+}
